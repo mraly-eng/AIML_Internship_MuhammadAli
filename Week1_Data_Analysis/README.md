@@ -1,4 +1,4 @@
-# AI & Machine Learning Internship | Week 01 — Advanced Data Analysis
+# AI & Machine Learning Internship | Week 01 Advanced Data Analysis
 
 **A practical exploration of student academic performance using Python, statistical analysis, and data-driven techniques.**
 
