@@ -4,7 +4,7 @@
 
 **Student:** Muhammad Ali  
 **University:** Quaid-e-Awam University of Engineering, Sciences & Technology (QUEST), Nawabshah  
-**Program:** BS Artificial Intelligence – Evening, Batch 2025  
+**Program:** BS Artificial Intelligence, Batch 2025  
 **Internship:** AI & Machine Learning Internship  
 **Organization:** QUEST Nawabshah × Skill Set Go EduTech  
 **Week:** 2  
