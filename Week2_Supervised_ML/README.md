@@ -23,9 +23,9 @@ The objective is to understand how different machine learning algorithms work, e
 | Task | Topic | Status |
 |---|---|---|
 | Task 05 | Regression – Regularization & Model Diagnostics | Completed |
-| Task 06 | Imbalanced Classification, ROC/PR Curves & Threshold Tuning | Pending |
-| Task 07 | KNN & Support Vector Machines (SVM) | Pending |
-| Task 08 | Tree Ensembles & Feature Importance | Pending |
+| Task 06 | Imbalanced Classification, ROC/PR Curves & Threshold Tuning | Completed |
+| Task 07 | KNN & Support Vector Machines (SVM) | Completed |
+| Task 08 | Tree Ensembles & Feature Importance | Completed |
 
 ## Task 05 – Regression: Regularization & Model Diagnostics
 
