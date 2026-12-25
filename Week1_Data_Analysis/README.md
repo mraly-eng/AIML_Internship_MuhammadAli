@@ -181,9 +181,9 @@ Make sure `student-mat.csv` is available in the notebook's working directory bef
 | Task | Description | Status |
 |---|---|---|
 | Task 01 | Advanced Exploratory Data Analysis | Completed |
-| Task 02 | Data Cleaning and Preparation | Planned |
-| Task 03 | Statistical Analysis and Hypothesis Testing | Planned |
-| Task 04 | Feature Engineering and Machine Learning Preparation | Planned |
+| Task 02 | Data Cleaning and Preparation | Completed |
+| Task 03 | Statistical Analysis and Hypothesis Testing | Completed |
+| Task 04 | Feature Engineering and Machine Learning Preparation | Completed |
 
 *Progress will be updated as each task is completed.*
 
