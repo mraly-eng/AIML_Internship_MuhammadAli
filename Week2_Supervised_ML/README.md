@@ -1,6 +1,6 @@
 
 # AI & Machine Learning Internship – Week 2
-## Supervised Machine Learning (Intermediate Track)
+## Supervised Machine Learning 
 
 **Student:** Muhammad Ali  
 **University:** Quaid-e-Awam University of Engineering, Sciences & Technology (QUEST), Nawabshah  
