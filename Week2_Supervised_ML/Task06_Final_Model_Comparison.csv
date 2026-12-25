@@ -1,0 +1,5 @@
+,Accuracy,Precision,Recall,F1 Score
+Baseline Logistic,1.0,1.0,1.0,1.0
+Class-Weighted Logistic,0.9743589743589743,0.75,1.0,0.8571428571428571
+SMOTE Logistic,1.0,1.0,1.0,1.0
+Tuned Threshold Logistic,1.0,1.0,1.0,1.0
